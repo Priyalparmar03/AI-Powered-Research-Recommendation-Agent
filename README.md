@@ -347,6 +347,13 @@ Designed a dedicated CEO Pitch Agent to generate personalized consulting recomme
 
 ---
 
+## Demo Video
+
+Watch the demo here:
+
+https://drive.google.com/file/d/10Szj2f1mzT5LX6sD6tekwl5dkZGqbx3U/view?usp=sharing
+
+
 ## Author
 
 Priyal Parmar
